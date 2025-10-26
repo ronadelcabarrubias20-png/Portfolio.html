@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      width: 100%;
+      padding: 30px 0;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffde59;
+    }
+
+    .hero {
+      margin-top: 80px;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .hero img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 500px;
+      margin: 10px auto;
+      color: #e3e3e3;
+    }
+
+    .projects {
+      width: 90%;
+      max-width: 1000px;
+      margin-top: 70px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 15px;
+      transition: 0.4s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      font-size: 0.95rem;
+      color: #e0e0e0;
+    }
+
+    .project-card a {
+      display: inline-block;
+      margin-top: 10px;
+      background: #fff;
+      color: #2575fc;
+      padding: 8px 16px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .project-card a:hover {
+      background: #ffde59;
+      color: #000;
+    }
+
+    /* Added project image styling */
+    .project-image {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      margin: 70px 0 40px;
+    }
+
+    .contact h2 {
+      margin-bottom: 15px;
+    }
+
+    .contact a {
+      background: #fff;
+      color: #2575fc;
+      padding: 10px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .contact a:hover {
+      background: #ffde59;
+      color: #000;
+    }
+
+    footer {
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MY PORTFOLIO</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="about">
+    <img src="nawng.jpg" alt="My Picture">
+    <h2>Hello, I'm <span style="color:#ffde59;">RONADEL CABARRUBIAS</span> 👋</h2>
+    <p>
+      I'm a passionate web developer who loves creating clean, modern, and responsive designs that bring ideas to life. Also know  IT student is someone pursuing education and training in the field of Information Technology, which encompasses computer systems, software, networks, and digital solutions. They are typically curious, analytical, and detail-oriented, with a strong interest in technology and problem-solving.
+    </p>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="project-card">
+      <img src="roblox.png" alt="Final Horde Game" class="project-image">
+      <h3>🧟 FINAL PROJECT</h3>
+      <p>In The Horde, humor is as scarce as a safe corner in a zombie-infested building. But if there were a survivor with a knack for one-liners, they'd probably say something like that.</p>
+      <a href="https://www.roblox.com/games/123051230205082/Final-Horde" target="_blank">View Project</a>
+      <img src="roblox.png" alt="Final Horde Game" class="project-image">
+    </div>
+
+    <div class="project-card">
+      <img src="snake.jpg" alt="Neon Snake Game" class="project-image">
+      <h3>🎮 Neon Snake Game</h3>
+      <p>n Neon Snake, boredom meets its nemesis. Dodge, slither, and grow as you chase high scores in a neon-lit labyrinth of chaos. Eat, survive, and maybe, just maybe, become a legend.</p>
+      <a href="snake.html" target="_blank">Play Game</a>
+      <img src="snake.jpg" alt="Neon Snake Game" class="project-image">
+    </div>
+
+    <div class="project-card">
+      <img src="bato pick.jpg" alt="Bato Bato Pick Game" class="project-image">
+      <h3>🎮 Bato Bato Pick Game</h3>
+      <p>In Bato Bato Pick, strategy and luck collide in an epic Rock–Paper–Scissors showdown. Will you outsmart your opponent, or will fate pick your move for you? Only the bold can triumph.</p>
+      <a href="bato-bato-pick.html" target="_blank">Play Game</a>
+            <img src="bato pick.jpg" alt="Bato Bato Pick Game" class="project-image">
+
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Let's Connect And Know Me More!</h2>
+    <a href="mailto:ronadelcabarrubias20@gmail.com">Email Me</a>
+  </section>
+
+  <footer>
+    &copy; 2025 RONADEL CABARRUBIAS. All rights reserved.
+  </footer>
+</body>
+</html>
